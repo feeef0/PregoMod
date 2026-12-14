@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pregomod"
+version="1.0.0"
+displayName="Prego"
+description='''Adiciona o item Prego (Curios, slot head). Quem o usa vê todas as entidades com glowing; ninguém mais vê.'''
+
+[[dependencies.pregomod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pregomod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pregomod]]
+modId="curios"
+mandatory=true
+versionRange="[5.4.0,)"
+ordering="NONE"
+side="BOTH"
