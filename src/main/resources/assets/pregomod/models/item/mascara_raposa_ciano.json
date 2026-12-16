@@ -1,0 +1,4 @@
+{
+  "parent": "item/generated",
+  "textures": { "layer0": "pregomod:item/mascara_raposa_ciano" }
+}

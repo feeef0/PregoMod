@@ -1,10 +1,11 @@
 package com.example.pregomod;
 
-import net.minecraft.world.item.CreativeModeTabs;
+import com.example.pregomod.network.ModNetwork;
 import net.minecraft.world.item.Item;
-import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.config.ModConfig;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -24,12 +25,10 @@ public class PregoMod {
     public PregoMod() {
         IEventBus modBus = FMLJavaModLoadingContext.get().getModEventBus();
         ITEMS.register(modBus);
-        modBus.addListener(this::addToCreativeTab);
-    }
-
-    private void addToCreativeTab(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
-            event.accept(PREGO);
-        }
+        ModItems.ITEMS.register(modBus);
+        ModEntities.ENTITIES.register(modBus);
+        ModCreativeTabs.TABS.register(modBus);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, PregoConfig.SPEC);
+        ModNetwork.register();
     }
 }

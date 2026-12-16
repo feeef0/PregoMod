@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "I I",
+    "CIC",
+    "CIC"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "C": { "item": "minecraft:cyan_wool" }
+  },
+  "result": { "item": "pregomod:mascara_raposa_ciano" }
+}

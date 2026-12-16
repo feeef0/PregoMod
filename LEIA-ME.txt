@@ -1,15 +1,17 @@
-PREGO - projeto completo (Forge 1.20.1 + Curios), pronto para o GitHub
+PINGO + SER DE LAVA - atualização do mod (Forge 1.20.1)
 
-1. Crie uma conta em github.com e clique em "New repository" (nome: pregomod, pode ser privado).
-2. Extraia este zip. Na página do repositório: "uploading an existing file" e arraste
-   TODO O CONTEÚDO da pasta pregomod (build.gradle, gradlew, gradle/, src/, .github/ ...).
-   Se a pasta .github não subir (pasta oculta), use "Add file > Create new file", digite
-   .github/workflows/build.yml e cole o conteúdo do arquivo build.yml deste zip.
-3. Faça o commit. Abra a aba "Actions": o build roda sozinho (leva uns minutos na 1ª vez).
-4. Quando ficar verde, clique no build e baixe "pregomod-jar" em Artifacts.
-   Dentro do zip baixado está pregomod-1.0.jar.
-5. Coloque esse .jar + o Curios (Forge 1.20.1, versão 5.x) na pasta mods do Minecraft com Forge 1.20.1.
+Contém SOMENTE os arquivos novos/alterados (pasta src). Não mexe no resto do projeto.
 
-Se o build falhar (X vermelho): abra o build, copie o erro e mande para a IA.
-Se reclamar que a versão do Forge não existe, troque forge_version em gradle.properties
-pela mais recente da 1.20.1 em files.minecraftforge.net.
+Como aplicar no GitHub:
+1. Extraia este zip.
+2. No repositório PregoMod: Add file > Upload files.
+3. Arraste a pasta "src" inteira para a área de upload (ela se junta à sua pasta src atual
+   e substitui só os arquivos de mesmo nome: PregoMod.java e os dois arquivos de idioma).
+4. Aguarde a lista carregar e clique em Commit changes.
+5. Aba Actions: espere o build ficar verde e baixe o pregomod-jar em Artifacts.
+
+Para testar no jogo (perfil Forge 1.20.1 com Curios):
+- Aba criativa "Pregomod": Ovo de Spawn de Pingo, Máscara, Núcleo e Chama Primordial.
+- Comandos de teste (operador): /pregomod race lava  e  /pregomod race clear
+- Teclas: Z usa a habilidade; Shift+Z abre o menu (mudam em Opções > Controles > Pregomod).
+- Valores (dano, raio, recarga...) em config/pregomod-common.toml depois de abrir o jogo uma vez.

@@ -1,3 +1,24 @@
 {
-  "item.pregomod.prego": "Bolt"
+  "item.pregomod.prego": "Bolt",
+  "item.pregomod.mascara_raposa_ciano": "Cyan Fox Mask",
+  "item.pregomod.nucleo_slime_magma": "Magma Slime Core",
+  "item.pregomod.chama_primordial": "Primordial Flame",
+  "item.pregomod.pingo_spawn_egg": "Pingo Spawn Egg",
+  "entity.pregomod.pingo": "Pingo",
+  "itemGroup.pregomod": "Pregomod",
+  "key.categories.pregomod": "Pregomod",
+  "key.pregomod.use_ability": "Use ability",
+  "key.pregomod.open_menu": "Ability menu",
+  "screen.pregomod.abilities": "Ability Menu",
+  "ability.pregomod.pulao": "Great Leap",
+  "ability.pregomod.pulao.desc": "A huge leap that explodes in lava on landing, burning everything nearby.",
+  "ability.pregomod.compaixao": "Compassion",
+  "ability.pregomod.compaixao.desc": "Heals you and nearby allies with a healing flame and shields them from fire.",
+  "race.pregomod.lava_being": "Lava Being",
+  "message.pregomod.pingo_hint": "Pingo seems interested in a Cyan Fox Mask...",
+  "message.pregomod.became_lava": "You are now a Lava Being!",
+  "message.pregomod.already_lava": "You are already a Lava Being.",
+  "message.pregomod.no_race": "You have no abilities.",
+  "message.pregomod.cooldown": "Ability on cooldown: %s s",
+  "message.pregomod.ability_selected": "Selected ability: %s"
 }

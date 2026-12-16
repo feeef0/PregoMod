@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MNM",
+    " M "
+  ],
+  "key": {
+    "M": { "item": "minecraft:magma_cream" },
+    "N": { "item": "pregomod:nucleo_slime_magma" }
+  },
+  "result": { "item": "pregomod:chama_primordial" }
+}

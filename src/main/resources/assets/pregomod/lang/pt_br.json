@@ -1,3 +1,24 @@
 {
-  "item.pregomod.prego": "Prego"
+  "item.pregomod.prego": "Prego",
+  "item.pregomod.mascara_raposa_ciano": "Máscara de Raposa-Ciano",
+  "item.pregomod.nucleo_slime_magma": "Núcleo de Slime de Magma",
+  "item.pregomod.chama_primordial": "Chama Primordial",
+  "item.pregomod.pingo_spawn_egg": "Ovo de Spawn de Pingo",
+  "entity.pregomod.pingo": "Pingo",
+  "itemGroup.pregomod": "Pregomod",
+  "key.categories.pregomod": "Pregomod",
+  "key.pregomod.use_ability": "Usar habilidade",
+  "key.pregomod.open_menu": "Menu de Habilidades",
+  "screen.pregomod.abilities": "Menu de Habilidades",
+  "ability.pregomod.pulao": "Pulão",
+  "ability.pregomod.pulao.desc": "Salto altíssimo que explode em lava ao pousar, queimando quem estiver perto.",
+  "ability.pregomod.compaixao": "Compaixão",
+  "ability.pregomod.compaixao.desc": "Cura você e os aliados próximos com uma chama de cura e os protege do fogo.",
+  "race.pregomod.lava_being": "Ser de Lava",
+  "message.pregomod.pingo_hint": "Pingo parece interessado em uma Máscara de Raposa-Ciano...",
+  "message.pregomod.became_lava": "Você agora é um Ser de Lava!",
+  "message.pregomod.already_lava": "Você já é um Ser de Lava.",
+  "message.pregomod.no_race": "Você não possui habilidades.",
+  "message.pregomod.cooldown": "Habilidade em recarga: %s s",
+  "message.pregomod.ability_selected": "Habilidade selecionada: %s"
 }
