@@ -18,6 +18,10 @@ public final class PregoConfig {
     public static final ForgeConfigSpec.IntValue COMPAIXAO_FIRE_SECONDS;
     public static final ForgeConfigSpec.IntValue COMPAIXAO_COOLDOWN;
 
+    public static final ForgeConfigSpec.BooleanValue PINGO_SPAWN_ENABLED;
+    public static final ForgeConfigSpec.IntValue PINGO_SPAWN_COOLDOWN;
+    public static final ForgeConfigSpec.IntValue PINGO_MAX_NEARBY;
+
     static {
         ForgeConfigSpec.Builder b = new ForgeConfigSpec.Builder();
 
@@ -45,6 +49,15 @@ public final class PregoConfig {
                 .defineInRange("fireResistanceSeconds", 30, 0, 600);
         COMPAIXAO_COOLDOWN = b.comment("Recarga em segundos")
                 .defineInRange("cooldownSeconds", 20, 0, 600);
+        b.pop();
+
+        b.comment("Spawn do Pingo (florestas e desertos do Overworld, ao lado de poças de lava)").push("pingo");
+        PINGO_SPAWN_ENABLED = b.comment("Liga/desliga o spawn automático do Pingo (o ovo de spawn sempre funciona)")
+                .define("spawnEnabled", true);
+        PINGO_SPAWN_COOLDOWN = b.comment("Segundos mínimos entre dois spawns para o mesmo jogador")
+                .defineInRange("spawnCooldownSeconds", 300, 0, 86400);
+        PINGO_MAX_NEARBY = b.comment("Máximo de Pingos vivos num raio de 96 blocos do jogador")
+                .defineInRange("maxNearby", 1, 1, 10);
         b.pop();
 
         SPEC = b.build();

@@ -20,5 +20,11 @@
   "message.pregomod.already_lava": "Você já é um Ser de Lava.",
   "message.pregomod.no_race": "Você não possui habilidades.",
   "message.pregomod.cooldown": "Habilidade em recarga: %s s",
-  "message.pregomod.ability_selected": "Habilidade selecionada: %s"
+  "message.pregomod.ability_selected": "Habilidade selecionada: %s",
+  "message.pregomod.spawn.spawned": "Pingo apareceu perto de uma poça de lava.",
+  "message.pregomod.spawn.no_lava": "Nenhuma poça de lava na superfície num raio de 40 blocos.",
+  "message.pregomod.spawn.no_spot": "Achei lava, mas não há um bom lugar (floresta ou deserto, chão firme) por perto.",
+  "message.pregomod.spawn.wrong_dimension": "O Pingo só aparece no Overworld.",
+  "message.pregomod.spawn.too_many": "Já existe um Pingo por perto.",
+  "message.pregomod.spawn.cooldown": "Aguardando a recarga do spawn."
 }

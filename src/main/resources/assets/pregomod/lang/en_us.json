@@ -20,5 +20,11 @@
   "message.pregomod.already_lava": "You are already a Lava Being.",
   "message.pregomod.no_race": "You have no abilities.",
   "message.pregomod.cooldown": "Ability on cooldown: %s s",
-  "message.pregomod.ability_selected": "Selected ability: %s"
+  "message.pregomod.ability_selected": "Selected ability: %s",
+  "message.pregomod.spawn.spawned": "Pingo appeared near a lava pool.",
+  "message.pregomod.spawn.no_lava": "No surface lava pool within 40 blocks.",
+  "message.pregomod.spawn.no_spot": "Found lava, but there is no good spot (forest or desert, solid ground) nearby.",
+  "message.pregomod.spawn.wrong_dimension": "Pingo only appears in the Overworld.",
+  "message.pregomod.spawn.too_many": "There is already a Pingo nearby.",
+  "message.pregomod.spawn.cooldown": "Spawn is on cooldown."
 }
