@@ -1,0 +1,9 @@
+MANA + GIZ + RITUAIS (primeiro conjunto de magias)
+
+Contém só os arquivos novos/alterados (pasta src).
+Aplicar: Add file > Upload files > arraste a pasta "src" > Commit changes.
+Depois baixe o .jar novo em Actions > Artifacts e troque o antigo na pasta mods.
+
+Testes (operador): /pregomod mana fill | /pregomod mana set <valor>
+Giz: aba criativa "Pregomod" ou receita (2 farinha de osso + 1 bola de argila, sem formato).
+Valores (mana, regeneração, custos, círculos máximos, PvP): config/pregomod-common.toml
