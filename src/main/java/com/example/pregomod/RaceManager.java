@@ -161,6 +161,13 @@ public final class RaceManager {
             return;
         }
 
+        int manaCost = ability == ABILITY_PULAO
+                ? PregoConfig.PULAO_MANA_COST.get() : PregoConfig.COMPAIXAO_MANA_COST.get();
+        if (!ManaManager.consume(player, manaCost)) {
+            player.displayClientMessage(Component.translatable("message.pregomod.no_mana", manaCost), true);
+            return;
+        }
+
         if (ability == ABILITY_PULAO) {
             startPulao(player);
             data.putLong(cdKey, now + PregoConfig.PULAO_COOLDOWN.get() * 20L);

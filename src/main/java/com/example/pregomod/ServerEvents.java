@@ -1,7 +1,9 @@
 package com.example.pregomod;
 
+import com.mojang.brigadier.arguments.IntegerArgumentType;
 import net.minecraft.commands.Commands;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraftforge.event.RegisterCommandsEvent;
 import net.minecraftforge.event.TickEvent;
@@ -20,6 +22,7 @@ public class ServerEvents {
     public static void onLogin(PlayerEvent.PlayerLoggedInEvent event) {
         if (event.getEntity() instanceof ServerPlayer player) {
             RaceManager.sync(player);
+            ManaManager.sync(player);
         }
     }
 
@@ -27,6 +30,7 @@ public class ServerEvents {
     public static void onRespawn(PlayerEvent.PlayerRespawnEvent event) {
         if (event.getEntity() instanceof ServerPlayer player) {
             RaceManager.sync(player);
+            ManaManager.sync(player);
         }
     }
 
@@ -34,19 +38,29 @@ public class ServerEvents {
     public static void onLogout(PlayerEvent.PlayerLoggedOutEvent event) {
         RaceManager.forget(event.getEntity().getUUID());
         PingoSpawner.forget(event.getEntity().getUUID());
+        ManaManager.forget(event.getEntity().getUUID());
     }
 
     /** A raça sobrevive à morte. */
     @SubscribeEvent
     public static void onClone(PlayerEvent.Clone event) {
         RaceManager.copyData(event.getOriginal(), event.getEntity());
+        ManaManager.copyData(event.getOriginal(), event.getEntity());
     }
 
     @SubscribeEvent
     public static void onPlayerTick(TickEvent.PlayerTickEvent event) {
         if (event.phase == TickEvent.Phase.END && event.player instanceof ServerPlayer player) {
             RaceManager.tick(player);
+            ManaManager.tick(player);
             PingoSpawner.tick(player);
+        }
+    }
+
+    @SubscribeEvent
+    public static void onLevelTick(TickEvent.LevelTickEvent event) {
+        if (event.phase == TickEvent.Phase.END && event.level instanceof ServerLevel level) {
+            RitualManager.tickLevel(level);
         }
     }
 
@@ -61,6 +75,7 @@ public class ServerEvents {
      * Comandos de teste (exigem permissão de operador):
      *   /pregomod race lava | clear
      *   /pregomod pingo spawn   (tenta fazer o Pingo aparecer agora e diz o resultado)
+     *   /pregomod mana fill | set <valor>
      */
     @SubscribeEvent
     public static void onCommands(RegisterCommandsEvent event) {
@@ -77,6 +92,19 @@ public class ServerEvents {
                             RaceManager.clearRace(player);
                             return 1;
                         })))
+                .then(Commands.literal("mana")
+                        .then(Commands.literal("fill").executes(ctx -> {
+                            ServerPlayer player = ctx.getSource().getPlayerOrException();
+                            ManaManager.set(player, ManaManager.max(player));
+                            return 1;
+                        }))
+                        .then(Commands.literal("set")
+                                .then(Commands.argument("valor", IntegerArgumentType.integer(0, 10000))
+                                        .executes(ctx -> {
+                                            ServerPlayer player = ctx.getSource().getPlayerOrException();
+                                            ManaManager.set(player, IntegerArgumentType.getInteger(ctx, "valor"));
+                                            return 1;
+                                        }))))
                 .then(Commands.literal("pingo")
                         .then(Commands.literal("spawn").executes(ctx -> {
                             ServerPlayer player = ctx.getSource().getPlayerOrException();

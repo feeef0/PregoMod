@@ -27,5 +27,8 @@ public final class ModItems {
     public static final RegistryObject<Item> PINGO_EGG = ITEMS.register("pingo_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.PINGO, 0x392D4D, 0xE8641B, new Item.Properties()));
 
+    public static final RegistryObject<Item> CHALK = ITEMS.register("giz",
+            () -> new ChalkItem(new Item.Properties().durability(64)));
+
     private ModItems() {}
 }

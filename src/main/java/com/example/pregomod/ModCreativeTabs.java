@@ -21,6 +21,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.MAGMA_CORE.get());
                         output.accept(ModItems.PRIMORDIAL_FLAME.get());
                         output.accept(ModItems.PINGO_EGG.get());
+                        output.accept(ModItems.CHALK.get());
                     })
                     .build());
 

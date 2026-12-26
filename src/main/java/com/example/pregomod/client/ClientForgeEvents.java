@@ -1,5 +1,6 @@
 package com.example.pregomod.client;
 
+import com.example.pregomod.ClientManaData;
 import com.example.pregomod.ClientRaceData;
 import com.example.pregomod.PregoMod;
 import com.example.pregomod.network.ModNetwork;
@@ -46,5 +47,6 @@ public class ClientForgeEvents {
     @SubscribeEvent
     public static void onLogout(ClientPlayerNetworkEvent.LoggingOut event) {
         ClientRaceData.reset();
+        ClientManaData.reset();
     }
 }
